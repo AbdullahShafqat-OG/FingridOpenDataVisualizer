@@ -27,13 +27,13 @@ class Display:
     def show_welcome(self):
         """Display welcome banner."""
         welcome_text = """
-[bold cyan]╔═══════════════════════════════════════════════════════╗[/bold cyan]
-[bold cyan]║                                                       ║[/bold cyan]
-[bold cyan]║       [bold white]Fingrid Open Data Visualizer[/bold white]              ║[/bold cyan]
-[bold cyan]║                                                       ║[/bold cyan]
-[bold cyan]║       [white]Electricity Data from Finland[/white]                ║[/bold cyan]
-[bold cyan]║                                                       ║[/bold cyan]
-[bold cyan]╚═══════════════════════════════════════════════════════╝[/bold cyan]
+[bold cyan]╔══════════════════════════════════════╗[/bold cyan]
+[bold cyan]║                                      ║[/bold cyan]
+[bold cyan]║     [bold white]Fingrid Open Data Visualizer[/bold white]     ║[/bold cyan]
+[bold cyan]║                                      ║[/bold cyan]
+[bold cyan]║    [white]Electricity Data from Finland[/white]     ║[/bold cyan]
+[bold cyan]║                                      ║[/bold cyan]
+[bold cyan]╚══════════════════════════════════════╝[/bold cyan]
 """
         self.console.print(welcome_text)
         self.console.print()

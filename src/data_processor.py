@@ -5,7 +5,7 @@ Handles parsing, formatting, and statistical analysis of API response data.
 """
 
 import logging
-from datetime import datetime
+from datetime import datetime, UTC
 from typing import Dict, List, Any, Optional
 from dateutil import parser as date_parser
 
@@ -113,7 +113,7 @@ class DataProcessor:
             return date_parser.parse(timestamp_str)
         except Exception as e:
             logger.warning(f"Failed to parse timestamp '{timestamp_str}': {str(e)}")
-            return datetime.utcnow()
+            return datetime.now(UTC)
 
     @staticmethod
     def format_for_display(

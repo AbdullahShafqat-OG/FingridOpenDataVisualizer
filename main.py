@@ -7,7 +7,7 @@ the Fingrid Open Data API in a user-friendly terminal interface.
 
 import sys
 import logging
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, UTC
 from typing import Optional
 
 from src.config import Config, ConfigurationError
@@ -178,7 +178,7 @@ class FingridApp:
 
         # Handle relative time expressions
         if time_input == "now":
-            return datetime.utcnow()
+            return datetime.now(UTC)
 
         # Handle "X hours/days/weeks ago"
         if "ago" in time_input:
@@ -189,13 +189,13 @@ class FingridApp:
                     unit = parts[1].rstrip('s')  # Remove plural 's'
 
                     if unit == "minute":
-                        return datetime.utcnow() - timedelta(minutes=value)
+                        return datetime.now(UTC) - timedelta(minutes=value)
                     elif unit == "hour":
-                        return datetime.utcnow() - timedelta(hours=value)
+                        return datetime.now(UTC) - timedelta(hours=value)
                     elif unit == "day":
-                        return datetime.utcnow() - timedelta(days=value)
+                        return datetime.now(UTC) - timedelta(days=value)
                     elif unit == "week":
-                        return datetime.utcnow() - timedelta(weeks=value)
+                        return datetime.now(UTC) - timedelta(weeks=value)
                 except ValueError:
                     pass
 

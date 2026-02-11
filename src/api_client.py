@@ -233,8 +233,8 @@ class FingridAPIClient:
         """
         try:
             # Try to fetch a small amount of data from a known dataset
-            from datetime import datetime, timedelta
-            end_time = datetime.utcnow()
+            from datetime import datetime, timedelta, UTC
+            end_time = datetime.now(UTC)
             start_time = end_time - timedelta(minutes=10)
 
             self.get_dataset_data(

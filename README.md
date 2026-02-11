@@ -82,9 +82,9 @@ python main.py
 ```
 ╔═══════════════════════════════════════════════════════╗
 ║                                                       ║
-║       Fingrid Open Data Visualizer                   ║
+║       Fingrid Open Data Visualizer                    ║
 ║                                                       ║
-║       Electricity Data from Finland                  ║
+║       Electricity Data from Finland                   ║
 ║                                                       ║
 ╚═══════════════════════════════════════════════════════╝
 
@@ -109,7 +109,7 @@ Format: YYYY-MM-DD HH:MM or use relative time (e.g., '1 day ago', 'now')
 Start time [24 hours ago]: 6 hours ago
 End time [now]: now
 
-╭─────────────────── Total Electricity Production ───────────────────╮
+╭──────────── Total Electricity Production ────────────╮
 │ Timestamp              │          Value │ Unit       │
 ├────────────────────────┼────────────────┼────────────┤
 │ 2026-02-11 05:00:00... │      8,234.50  │ MW         │
