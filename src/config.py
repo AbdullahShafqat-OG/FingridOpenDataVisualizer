@@ -13,12 +13,11 @@ from dotenv import load_dotenv
 env_path = Path(__file__).parent.parent / '.env'
 load_dotenv(dotenv_path=env_path)
 
-# Configure logging
+# Configure logging (only to file, not console, to keep Rich UI clean)
 logging.basicConfig(
     level=logging.INFO,
     format='[%(asctime)s] %(levelname)s - %(name)s - %(message)s',
     handlers=[
-        logging.StreamHandler(),
         logging.FileHandler('fingrid_app.log')
     ]
 )
